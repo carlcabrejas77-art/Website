@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn HTML & Programming Basics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Login Overlay -->
+  <div id="intro-page" class="overlay">
+    <div class="intro-content">
+      <h2>Welcome to Learn Programming</h2>
+      <p>Enter your information to continue:</p>
+      <input type="text" id="name" placeholder="Your Name">
+      <input type="number" id="age" placeholder="Your Age">
+      <button id="enter-btn">Enter Website</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <h1>Learn HTML & Programming Basics</h1>
+    <p>Created by: <strong>Carl Louie Cabrejas</strong></p>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <section class="intro">
+      <h2>Introduction</h2>
+      <p>
+        Welcome to this mini guide about HTML, CSS, and JavaScript — the three building blocks of web development.
+        Here, you'll learn what they are and how they work together to create websites.
+      </p>
+    </section>
+
+    <section class="topics">
+      <h2>Topics</h2>
+      <div class="code-buttons">
+        <button onclick="showInfo('html')">HTML</button>
+        <button onclick="showInfo('css')">CSS</button>
+        <button onclick="showInfo('js')">JavaScript</button>
+      </div>
+
+      <div id="html" class="info-box">
+        <h3>HTML (Structure)</h3>
+        <p>HTML or HyperText Markup Language gives structure to a webpage using tags like headings, paragraphs, and links.</p>
+        <pre><code>&lt;h1&gt;Hello, World!&lt;/h1&gt;</code></pre>
+      </div>
+
+      <div id="css" class="info-box">
+        <h3>CSS (Design)</h3>
+        <p>CSS or Cascading Style Sheets makes the website beautiful by controlling colors, fonts, and layout.</p>
+        <pre><code>h1 { color: blue; text-align: center; }</code></pre>
+      </div>
+
+      <div id="js" class="info-box">
+        <h3>JavaScript (Behavior)</h3>
+        <p>JavaScript adds interactivity, such as buttons that respond, animations, and data validation.</p>
+        <pre><code>alert("Welcome to JavaScript!");</code></pre>
+      </div>
+    </section>
+
+    <section class="body">
+      <h2>Body</h2>
+      <p>
+        These three languages form the heart of the web. HTML builds the structure, CSS styles it beautifully,
+        and JavaScript makes it interactive. Together, they bring your ideas to life on screen.
+      </p>
+    </section>
+
+    <section class="conclusion">
+      <h2>Conclusion</h2>
+      <p>
+        Mastering HTML, CSS, and JavaScript will give you the foundation to build your own websites and applications.
+        Keep practicing and exploring!
+      </p>
+    </section>
+
+    <!-- Feedback -->
+    <section class="feedback">
+      <h2>Feedback</h2>
+      <p>We’d love to hear from you!</p>
+      <form id="feedbackForm">
+        <textarea id="feedback" placeholder="Write your feedback here..." required></textarea>
+        <button type="submit">Submit Feedback</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
